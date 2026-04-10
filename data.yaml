@@ -1,0 +1,7 @@
+names:
+- Accident
+- NonAccident
+nc: 2
+path: /content/drive/MyDrive/Road_accident_detection/arms_workspace/yolo_images
+train: train/images
+val: val/images
